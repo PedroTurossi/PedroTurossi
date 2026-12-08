@@ -1,7 +1,7 @@
 {
   "version": 1,
   "username": "PedroTurossi",
-  "updatedAt": "2026-12-07T08:36:51.378Z",
+  "updatedAt": "2026-12-08T02:20:32.317Z",
   "repos": 20,
   "languageCount": 9,
   "languages": [
@@ -9,43 +9,43 @@
       "name": "Python",
       "color": "#3572A5",
       "bytes": 79538,
-      "percent": 30.050513637170784
+      "percent": 29.979947531887944
     },
     {
       "name": "C#",
       "color": "#7355dd",
       "bytes": 71177,
-      "percent": 26.891616700858766
+      "percent": 26.82846847390164
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
       "bytes": 50471,
-      "percent": 19.06861467200139
+      "percent": 19.023836806079064
     },
     {
       "name": "PHP",
       "color": "#4F5D95",
       "bytes": 40212,
-      "percent": 15.192628107042061
+      "percent": 15.156952024846968
     },
     {
       "name": "C",
       "color": "#555555",
       "bytes": 15906,
-      "percent": 6.009498226166593
+      "percent": 5.995386424629859
     },
     {
       "name": "Java",
       "color": "#b07219",
       "bytes": 4333,
-      "percent": 1.637064995220662
+      "percent": 1.633220758073757
     }
   ],
   "stats": {
     "commits": 114,
     "followers": 8,
-    "views": 188
+    "views": 192
   },
-  "viewCounterSelfHits": 234
+  "viewCounterSelfHits": 235
 }
